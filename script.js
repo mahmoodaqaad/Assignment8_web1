@@ -3,7 +3,7 @@ let screen = document.getElementById("screen");
 let firstNumber = 0;
 let operator = "";
 let newNumber = false;
-
+  
 
 // اضافة الرقم ع الشاشة
 
