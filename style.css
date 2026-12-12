@@ -1,0 +1,76 @@
+body {
+    background-color: black;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+
+}
+
+
+
+/* شكل الحاسبة */
+
+.calculator {
+    background-color: darkslategray;
+    width: 280px;
+    max-width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.calculator h3 {
+    text-align: center;
+    color: orange;
+}
+
+/* الشاشة الي بتظهر عليها النتيجة */
+
+#screen {
+    background-color: black;
+    padding: 20px;
+    font-size: 30px;
+    text-align: right;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* قسمت الازرار لاربع اعمدة */
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    background-color: gray;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: dimgray;
+}
+
+.red {
+    background-color: darkred;
+}
+
+.operator {
+    background-color: darkgoldenrod;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+.equal {
+    background-color: orange;
+    color: black;
+}
